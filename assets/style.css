@@ -10,10 +10,10 @@ header{background:#0b1220;color:#fff;padding:0;text-align:left;position:sticky;t
 nav{margin-left:auto}
 nav a{color:#e2e8f0;margin:0 0 0 18px;font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:1px;font-family:Arial,sans-serif}
 nav a:hover{color:#facc15;text-decoration:none}
-.hero{background:linear-gradient(120deg,#052e16,#14532d 45%,#713f12);color:#fff;padding:46px 20px 40px;text-align:center}
-.hero h1{font-size:42px;margin:0 auto 12px;font-weight:900;max-width:860px;line-height:1.2}.hero p{max-width:780px;margin:auto;font-size:18px;color:#e7f6ec}
+.hero{background:#1e63e9;color:#fff;padding:46px 20px 40px;text-align:center} /* Boss 2026-12-25: hero sirf blue/white, baqi magazine colourful */
+.hero h1{font-size:42px;margin:0 auto 12px;font-weight:900;max-width:860px;line-height:1.2}.hero p{max-width:780px;margin:auto;font-size:18px;color:#ffffff}
 .hero .badges{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.hero .badges span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:7px 16px;font-size:14px;font-weight:700}
+.hero .badges span{background:#ffffff;color:#1e63e9;border:1px solid #ffffff;border-radius:99px;padding:7px 16px;font-size:14px;font-weight:700}
 .section-head{display:flex;align-items:center;gap:14px;margin:38px 0 18px}
 .section-head h2{border:0;padding:0;margin:0;font-size:28px;color:#0b1220;white-space:nowrap}
 .section-head:after{content:"";flex:1;height:4px;border-radius:99px;background:linear-gradient(90deg,#16a34a,#eab308,#f97316)}
