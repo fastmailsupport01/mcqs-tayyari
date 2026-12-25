@@ -12,6 +12,6 @@ var d=document.createElement('div');d.id='tt-loader';
 d.innerHTML='<div class="name">MCQS Tayyari</div><div class="sub">My Computer Quick Services</div><div class="bar"><i></i></div>';
 function show(){if(document.body&&!document.getElementById('tt-loader'))document.body.appendChild(d)}
 if(document.body)show();else document.addEventListener('DOMContentLoaded',show);
-function hide(){setTimeout(function(){d.classList.add('done');setTimeout(function(){d.remove()},500)},650)}
+function hide(){setTimeout(function(){d.classList.add('done');setTimeout(function(){d.remove()},500)},350)}
 if(document.readyState==='complete')hide();else window.addEventListener('load',hide);
-setTimeout(hide,2200);})();
+setTimeout(hide,1500);})();
