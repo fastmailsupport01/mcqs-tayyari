@@ -2,7 +2,12 @@
 *{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#1f2937;background:#f6f7fb;line-height:1.7}
 a{color:#1a4f9c;text-decoration:none}a:hover{text-decoration:underline}
 header{background:#ffffff;color:#0b1220;padding:0;text-align:left;position:sticky;top:0;z-index:50;box-shadow:0 4px 18px rgba(0,0,0,.25)}
-.topbar{background:linear-gradient(90deg,#16a34a,#eab308,#f97316);color:#111;font-family:Arial,sans-serif;font-size:13px;font-weight:700;text-align:center;padding:6px 12px}
+.topbar{background:linear-gradient(90deg,#16a34a,#eab308,#f97316);color:#111;font-family:Arial,sans-serif;font-size:13px;font-weight:700;padding:6px 0;overflow:hidden;white-space:nowrap}
+.ticker{display:inline-flex;gap:0;animation:ticker 45s linear infinite;will-change:transform}
+.topbar:hover .ticker{animation-play-state:paused}
+.ticker a{color:#111;padding:0 18px}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker{animation:none}}
 .header-in{max-width:1120px;margin:auto;padding:16px 18px 12px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px}
 .logo{font-size:34px;font-weight:900;color:#0b1220;letter-spacing:.5px;font-family:Arial,sans-serif}
 .logo span:nth-child(1){color:#38bdf8}.logo span:nth-child(2){color:#fb923c}.logo span:nth-child(3){color:#4ade80}
